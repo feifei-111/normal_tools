@@ -27,8 +27,8 @@ if [ -n "$ZSH_VERSION" ]; then
     export PROMPT='%B${HOST_PREFIX}${YELLOW}λ ${GREEN}%~${YELLOW}${vcs_info_msg_0_} ${YELLOW}>${NO_COLOR}%b '
 else
     # bash
-    source ~/bash_setup_scripts/git-tools/git-prompt.sh
-    source ~/bash_setup_scripts/git-tools/git-completion.sh
+    source ~/.config/git/git-prompt.sh
+    source ~/.config/git/git-completion.sh
     
     # 样式
     BOLD="\[\033[1m\]"

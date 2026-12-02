@@ -11,7 +11,11 @@ else
     RC_FILE=~/.bashrc
 fi
 
-cp -r bash_setup_scripts ~
+# 安装到 ~/.config（逐文件复制，不覆盖/删除目录中用户已有的其他文件）
+mkdir -p ~/.config/shell ~/.config/git
+cp ../.config/shell/set_ps1.sh ~/.config/shell/set_ps1.sh
+cp ../.config/git/git-prompt.sh ~/.config/git/git-prompt.sh
+cp ../.config/git/git-completion.sh ~/.config/git/git-completion.sh
 
 # 删除旧配置
 if grep -q "bash setup config by wzf" "$RC_FILE" 2>/dev/null; then
